@@ -1,0 +1,6 @@
+{
+  "name": "Brew & Gather",
+  "description": "An artisanal minimalist web application for Brew & Gather coffee, featuring our signature blends, origin stories, immersive cafe exploration, and seasonal selection orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
